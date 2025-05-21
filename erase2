@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MY PERSONAL PORTFOLIO - PRAGYA</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- ✅ FIXED: FontAwesome Kit link corrected (Replace with your own if you have one) -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <div id="header">
+    <div class="container">
+      <nav>
+        <img src="46.webp" class="logo" alt="Logo">
+        <ul>
+          <li><a href="#">HOME</a></li>
+          <li><a href="#">ABOUT</a></li>
+          <li><a href="#">SERVICES</a></li>
+          <li><a href="#">PORTFOLIO</a></li>
+          <li><a href="#">CONTACT</a></li>
+        </ul>
+      </nav>
+      <div class="headertext">
+        <p>WEB DEVELOPER</p>
+        <h2>HI, I'M PRAGYA TIWARI</h2>
+      </div>
+    </div>
+  </div>
+
+  <div id="about">
+    <div class="container">
+      <div class="row">
+        <div class="about-col-1">
+          <img src="personal.jpeg" alt="Personal Photo">
+        </div>
+        <div class="about-col-2">
+          <h1 class="subtitle">ABOUT ME</h1>
+          <p>Hi, I'm a second-year B.Tech student passionate about web development and trying to showcase my skills by making projects. In the future, I am planning to become a full-stack web developer.</p>
+
+          <div class="tab-titles">
+            <p class="tab-links active-link" onclick="opentab(event, 'skills')">SKILLS</p>
+            <p class="tab-links" onclick="opentab(event, 'experience')">EXPERIENCE</p>
+            <p class="tab-links" onclick="opentab(event, 'education')">EDUCATION</p>
+          </div>
+
+          <div class="tab-contents active-tab" id="skills">
+            <ul>
+              <li><span></span><br>Front-End Development<br>
+                1.HTML5<br>
+                2.CSS3 (Flexbox, Grid, Responsive Design)<br>
+                3.JavaScript (ES6+)<br>
+                4.DOM Manipulation<br>
+                5.Fetch API / Axios<br>
+                6.Responsive Design (Mobile-First)<br>
+                7.CSS Animations<br>
+                8.GSAP<br>
+                9.Locomotive Scroll<br>
+                10.Bootstrap / TailwindCSS<br>
+              </li>
+              <li><span>VERSION CONTROL</span><br>
+                1.Git (clone, commit, push, pull, branch)<br>
+                2.GitHub (hosting projects, collaboration)
+              </li>
+              <li><span>JAVA + DSA</span><br>
+                Java (OOP, Exception Handling, Collections)<br>
+                Data Structures: Arrays, Linked Lists, Trees, Graphs, etc.<br>
+                Algorithms: Sorting, Searching, Recursion, DP, Greedy<br>
+                Platforms: LeetCode, Codeforces, GFG, HackerRank
+              </li>
+            </ul>
+          </div>
+
+          <div class="tab-contents" id="experience">
+            <ul>
+              <li><span>FRONT-END WEB DEVELOPER</span><br>
+                Built responsive websites using HTML5, CSS3, JavaScript<br>
+                Used GSAP and Locomotive Scroll for animations<br>
+                Created Portfolio, Landing Pages, E-commerce UI<br>
+                Designed UI from Figma mockups
+              </li>
+              <li><span>Java Developer and DSA Enthusiast</span><br>
+                Practicing Java DSA (100+ problems solved)<br>
+                Built Java console apps (Bank Mgmt, Library Mgmt)
+              </li>
+              <li><span>Open Source & Personal Projects</span><br>
+                Contributed to small OSS & GitHub projects<br>
+                Maintained clean code and project documentation
+              </li>
+            </ul>
+          </div>
+
+          <div class="tab-contents" id="education">
+            <ul>
+              <li><span>B.Tech (Current)</span><br>Pursuing Engineering in Computer Science</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="services">
+    <div class="container">
+      <h1 class="sub-title">MY SERVICES</h1>
+      <div class="services-list">
+
+        <div>
+          <i class="fa-solid fa-code"></i>
+          <h2>Custom Front-End Web Development</h2>
+          <p>I create responsive, mobile-first websites that are visually appealing and function seamlessly across all devices.</p>
+          <a href="#">Learn More</a>
+        </div>
+
+        <div>
+          <i class="fa-solid fa-crop-simple"></i>
+          <h2>Interactive Animations &amp; Web Effects</h2>
+          <p>High-performance animations using GSAP and Locomotive Scroll to enhance UX with scroll effects and transitions.</p>
+          <a href="#">Learn More</a>
+        </div>
+
+        <div>
+          <i class="fa-solid fa-mobile"></i>
+          <h2>Java Development (Console &amp; Desktop Apps)</h2>
+          <p>I build Java-based console applications such as banking systems or to-do lists backed by solid data structure logic.</p>
+          <a href="#">Learn More</a>
+        </div>
+
+        <div>
+          <i class="fa-solid fa-mobile"></i>
+          <h2>Web Performance Optimization</h2>
+          <p>I improve load times through compression, lazy loading, and code minification for faster and smoother UX.</p>
+          <a href="#">Learn More</a>
+        </div>
+
+        <div>
+          <i class="fa-solid fa-mobile"></i>
+          <h2>Basic SEO &amp; Web Accessibility</h2>
+          <p>Enhance visibility with SEO tags and improve inclusivity via alt text, contrast, and proper semantic tags.</p>
+          <a href="#">Learn More</a>
+        </div>
+
+        <div>
+          <i class="fa-solid fa-mobile"></i>
+          <h2>Technical Consultation &amp; Code Review</h2>
+          <p>I review HTML, CSS, JavaScript, and Java code to ensure performance, readability, and best practices.</p>
+          <a href="#">Learn More</a>
+        </div>
+
+        <div>
+          <i class="fa-solid fa-mobile"></i>
+          <h2>Freelance Web Development &amp; Collaboration</h2>
+          <p>I take on freelance projects and contribute effectively to collaborative frontend or full-stack teams.</p>
+          <a href="#">Learn More</a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div id="portfolio">
+    <div class="container">
+      <h1 class="sub-title">MY WORK</h1>
+      <div class="work-list">
+
+        <div class="portfolio-website">
+          <img src="Screenshot 2025-04-29 121139.png" alt="Work Image 1">
+          <div class="layer">
+            <h3>Description: Personal portfolio website</h3>
+            <p>Features: Responsive design, GSAP animations, Locomotive Scroll<br>Tech: HTML, CSS, JavaScript</p>
+          </div>
+        </div>
+
+        <div class="ecommerce-landing-page">
+          <img src="Screenshot 2025-04-29 121139.png" alt="Work Image 2">
+          <div class="layer">
+            <h3>Description: E-commerce landing page</h3>
+            <p>Features: Product grid, responsive layout, Bootstrap<br>Tech: HTML, CSS, JS, Bootstrap</p>
+          </div>
+        </div>
+
+        <div class="todo-app">
+          <img src="img.avif" alt="Work Image 3">
+          <div class="layer">
+            <h3>Description: To-Do List App</h3>
+            <p>Features: Add/delete tasks, mark completed<br>Tech: HTML, CSS, JavaScript</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ✅ Tab Function Script -->
+  <script>
+    function opentab(event, tabname) {
+      var tablinks = document.getElementsByClassName("tab-links");
+      var tabcontents = document.getElementsByClassName("tab-contents");
+
+      for (var tablink of tablinks) {
+        tablink.classList.remove("active-link");
+      }
+      for (var tabcontent of tabcontents) {
+        tabcontent.classList.remove("active-tab");
+      }
+
+      event.currentTarget.classList.add("active-link");
+      document.getElementById(tabname).classList.add("active-tab");
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MY PERSONAL PORTFOLIO - PRAGYA</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <div id="header">
+    <div class="container">
+      <nav>
+        <img src="46.webp" class="logo" alt="Logo">
+        <ul id="sidemenu">
+          <li><a href="#header">HOME</a></li>
+          <li><a href="#about">ABOUT</a></li>
+          <li><a href="#services">SERVICES</a></li>
+          <li><a href="#portfolio">PORTFOLIO</a></li>
+          <li><a href="#contact">CONTACT</a></li>
+          <i class="fa-solid fa-circle-xmark" onclick="closemenu()"></i>
+        </ul>
+        <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+      </nav>
+      <div class="headertext">
+        <p>WEB DEVELOPER</p>
+        <h2>HI, I'M PRAGYA TIWARI</h2>
+      </div>
+    </div>
+  </div>
+
+  <div id="about">
+    <div class="container">
+      <div class="row">
+        <div class="about-col-1">
+          <img src="personal.jpeg" alt="Personal Photo">
+        </div>
+        <div class="about-col-2">
+          <h1 class="subtitle">ABOUT ME</h1>
+          <p>Hi, I'm a second-year B.Tech student passionate about web development and trying to showcase my skills by making projects. In the future, I am planning to become a full-stack web developer.</p>
+
+          <div class="tab-titles">
+            <p class="tab-links active-link" onclick="opentab(event, 'skills')">SKILLS</p>
+            <p class="tab-links" onclick="opentab(event, 'experience')">EXPERIENCE</p>
+            <p class="tab-links" onclick="opentab(event, 'education')">EDUCATION</p>
+          </div>
+
+          <div class="tab-contents active-tab" id="skills">
+            <ul>
+              <li><span></span><br>Front-End Development<br>
+                1.HTML5<br>
+                2.CSS3 (Flexbox, Grid, Responsive Design)<br>
+                3.JavaScript (ES6+)<br>
+                4.DOM Manipulation<br>
+                5.Fetch API / Axios (for basic API calls)<br>
+                6.Responsive Design (Mobile-First Approach)<br>
+                7.CSS Animations (Transitions, Keyframes)<br>
+                8.GSAP<br>
+                9.Locomotive Scroll<br>
+                10.Bootstrap / TailwindCSS<br>
+              </li>
+              <li><span>VERSION CONTROL</span><br>
+                1.Git (basics: clone, commit, push, pull, branch)<br>
+                2.GitHub (hosting projects, collaboration)
+              </li>
+              <li><span>JAVA + DSA</span><br>
+                Technical Skills: Java + DSA Section
+                1.Programming Languages:
+                Java (Core Concepts: OOP, Exception Handling, Collections Framework)<br>
+                2.Data Structures:
+                Arrays, Strings, Linked Lists, Stacks, Queues, Trees, Heaps, HashMaps, Graphs<br>
+                3.Algorithms:
+                Sorting (Bubble, Merge, Quick Sort), Searching (Binary Search), Recursion, Backtracking, Dynamic Programming, Greedy Algorithms<br>
+                4.Problem Solving Platforms:
+                LeetCode, Codeforces, HackerRank, GeeksforGeeks 
+              </li>
+            </ul>
+          </div>
+
+          <div class="tab-contents" id="experience">
+            <ul>
+              <li><span>FRONT-END WEB DEVELOPER</span><br>
+                Designed and developed responsive websites using HTML5, CSS3, and JavaScript (ES6+).<br>
+                Implemented advanced animations using GSAP and smooth scrolling experiences with Locomotive Scroll.<br>
+                Built multiple interactive projects including a Portfolio Website, Landing Pages, and E-commerce Front-End Templates.<br>
+                Collaborated with mock clients (friends/peers) to design custom UI layouts based on Figma mockups.<br>
+              </li>
+              <li><span>Java Developer and DSA Enthusiast</span><br>
+                Practicing Data Structures and Algorithms using Java on platforms like LeetCode and GeeksforGeeks.<br>
+                Implemented core data structures such as Arrays, Linked Lists, Stacks, Queues, Trees, and Graphs in Java.<br>
+                Solved 100+ algorithm problems covering Sorting, Searching, Recursion, and Dynamic Programming techniques.<br>
+                Built Java-based console applications to demonstrate logical problem-solving (Bank Management, Library Management systems).<br>
+              </li>
+              <li><span>Open Source & Personal Projects Contributor</span><br>
+                Contributed to small open-source repositories and personal GitHub projects showcasing Front-End designs and Java-based algorithms.<br>
+                Consistently documented coding practices with clean, readable commits and clear project README files.<br>
+              </li>
+            </ul>
+          </div>
+
+          <div class="tab-contents" id="education">
+            <ul>
+              <li><span>B.Tech (Current)</span><br>Pursuing Engineering in Computer Science</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="services">
+    <div class="container">
+      <h1 class="sub-title">MY SERVICES</h1>
+      <div class="services-list">
+
+        <div>
+          <i class="fa-solid fa-code"></i>
+          <h2>Custom Front-End Web Development</h2>
+          <p>I create responsive, mobile-first websites that are visually appealing...</p>
+          <a href="#">Learn More</a>
+        </div>
+      
+        <div>
+          <i class="fa-solid fa-wand-magic-sparkles"></i>
+          <h2>Interactive Animations & Web Effects</h2>
+          <p>I bring your websites to life with smooth, high-performance animations...</p>
+          <a href="#">Learn More</a>
+        </div>
+      
+        <div>
+          <i class="fa-brands fa-java"></i>
+          <h2>Java Development (Console & Desktop Apps)</h2>
+          <p>I build Java-based console applications for simple systems like banking apps...</p>
+          <a href="#">Learn More</a>
+        </div>
+      
+        <div>
+          <i class="fa-solid fa-gauge-high"></i>
+          <h2>Web Performance Optimization</h2>
+          <p>I optimize websites for faster loading times and improved performance...</p>
+          <a href="#">Learn More</a>
+        </div>
+      
+        <div>
+          <i class="fa-solid fa-chart-line"></i>
+          <h2>Basic SEO & Web Accessibility</h2>
+          <p>I help improve your website’s search engine ranking with basic SEO strategies...</p>
+          <a href="#">Learn More</a>
+        </div>
+      
+        <div>
+          <i class="fa-solid fa-code-branch"></i>
+          <h2>Technical Consultation & Code Review</h2>
+          <p>I provide expert consultation for web development best practices...</p>
+          <a href="#">Learn More</a>
+        </div>
+      
+        <div>
+          <i class="fa-solid fa-people-arrows"></i>
+          <h2>Freelance Web Development & Collaboration</h2>
+          <p>I am available for freelance web development projects...</p>
+          <a href="#">Learn More</a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div id="portfolio">
+    <div class="container">
+      <h1 class="sub-title">MY WORK</h1>
+      <div class="work-list">
+
+        <div class="project">
+          <img src="Screenshot 2025-04-29 121139.png" alt="Personal Portfolio Screenshot">
+          <div class="layer">
+            <h3>Personal Portfolio Website</h3>
+            <p>Built with HTML5, CSS3, and JavaScript.<br>
+              Features: Responsive design, GSAP animations, Locomotive Scroll.
+            </p>
+          </div>
+        </div>
+
+        <div class="project">
+          <img src="Screenshot 2025-04-29 121413.png" alt="E-commerce Landing Page Screenshot">
+          <div class="layer">
+            <h3>E-commerce Landing Page</h3>
+            <p>Product grid, responsive layout, animations.<br>
+              Tech: HTML, CSS, JavaScript, Bootstrap.
+            </p>
+          </div>
+        </div>
+
+        <div class="project">
+          <img src="img.avif" alt="To-Do List App Screenshot">
+          <div class="layer">
+            <h3>To-Do List App</h3>
+            <p>Interactive JavaScript to-do list.<br>
+              Features: Add/delete tasks, toggle completion.
+            </p>
+          </div>
+        </div>
+
+        <div class="project">
+          <img src="Screenshot 2025-04-29 182204.png" alt="Snake Game Screenshot">
+          <div class="layer">
+            <h3>Classic Snake Game</h3>
+            <p>JavaScript-based interactive snake game.<br>
+              Features: Keyboard controls, score tracking, increasing difficulty.
+            </p>
+          </div>
+        </div>
+
+        <div class="project">
+          <img src="Screenshot 2025-04-29 182409.png" alt="Dragon Game Screenshot">
+          <div class="layer">
+            <h3>Dragon Adventure Game</h3>
+            <p>A fun JavaScript mini-game.<br>
+              Features: Jump/attack animation, score system, collision detection.
+            </p>
+          </div>
+        </div>
+
+        <div class="project">
+          <img src="Screenshot 2025-04-29 121332.png" alt="Cynthia Ugwu Website Clone Screenshot">
+          <div class="layer">
+            <h3>Cynthia Ugwu Website Clone</h3>
+            <p>Clone of portfolio site with GSAP + Locomotive Scroll.<br>
+              Focus: Parallax, hover effects, smooth transitions.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div id="contact">
+    <div class="container">
+      <div class="row">
+        <div class="contact-left">
+          <h1 class="sub-title">CONTACT ME</h1>
+          <p><i class="fa-solid fa-paper-plane"></i> contact@pragyati0098@gmail.com</p>
+          <p><i class="fa-solid fa-phone"></i> 9236851796</p>
+          <div class="social-icons">
+            <a href="https://facebook.com/"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://instagram.com/"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://twitter.com/"><i class="fa-brands fa-twitter"></i></a>
+            <a href="https://linkedin.com/"><i class="fa-brands fa-linkedin"></i></a>
+          </div>
+          <a href="resume.pdf" download class="btn btn2">DOWNLOAD CV</a>
+        </div>
+
+        <div class="contact-right">
+          <form>
+            <input type="text" name="Name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="Message" rows="6" placeholder="Your message"></textarea>
+            <button type="submit" class="btn btn2">Submit</button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>&copy; Pragya Tiwari. Made with <i class="fa-solid fa-heart"></i> by Easy Tutorials</p>
+    </div>
+  </div>
+
+  <script>
+    function opentab(event, tabname) {
+      var tablinks = document.getElementsByClassName("tab-links");
+      var tabcontents = document.getElementsByClassName("tab-contents");
+
+      for (var tablink of tablinks) {
+        tablink.classList.remove("active-link");
+      }
+      for (var tabcontent of tabcontents) {
+        tabcontent.classList.remove("active-tab");
+      }
+
+      event.currentTarget.classList.add("active-link");
+      document.getElementById(tabname).classList.add("active-tab");
+    }
+  </script>
+
+  <script>
+    var sidemenu = document.getElementById("sidemenu");
+
+    function openmenu() {
+      sidemenu.style.right = "0";
+    }
+    function closemenu() {
+      sidemenu.style.right = "-200px";
+    }
+  </script>
+
+</body>
+</html>
